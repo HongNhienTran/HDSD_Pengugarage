@@ -1,4 +1,4 @@
-﻿# Danh sách hóa đơn
+# Danh sách hóa đơn
 
 Màn hình **Danh sách hóa đơn** giúp Lễ tân tra cứu toàn bộ hóa đơn bán lẻ và hóa đơn dịch vụ đã lập trong gara, kiểm tra trạng thái thanh toán và in lại hóa đơn cho khách khi cần.
 
@@ -7,9 +7,7 @@ Màn hình **Danh sách hóa đơn** giúp Lễ tân tra cứu toàn bộ hóa �
 ## 1. Đường dẫn truy cập
 - Trên thanh điều hướng (Header), chọn **Quản lý hóa đơn → Danh sách hóa đơn**.
 
-<div class="image-placeholder">
-📸 <strong>Vị trí chèn ảnh minh họa:</strong> Chụp màn hình <code>Danh sách hóa đơn</code> (<code>docs/public/images/le-tan/danh-sach-hoa-don.png</code>).
-</div>
+![Màn hình Danh sách hóa đơn](/images/quan-ly/08_QuanLy_HoaDon.png)
 
 ---
 

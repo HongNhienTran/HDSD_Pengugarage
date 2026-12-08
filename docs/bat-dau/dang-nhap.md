@@ -13,11 +13,11 @@ Trang này hướng dẫn cách mở ứng dụng **Pengu Garage** trên máy t�
      - *Lưu ý tài khoản mới:* Nếu bạn là nhân viên mới được tạo tài khoản, hãy dùng **mật khẩu mặc định ban đầu (`123456`)** do Quản lý hướng dẫn và đổi mật khẩu khi cần.
    - Có thể nhấn biểu tượng **con mắt** ở góc phải ô mật khẩu để hiện/ẩn ký tự đang nhập.
 3. *(Tùy chọn)* Đánh dấu vào ô **Ghi nhớ đăng nhập** nếu bạn dùng máy tính cố định tại quầy để phần mềm tự điền sẵn Mã nhân viên ở lần mở sau.
-4. Nhấn nút **Đăng nhập**. Hệ thống sẽ tự động mở đúng giao diện làm việc theo chức vụ của bạn (**Quản lý**, **Lễ tân**, hoặc **Kỹ thuật viên**).
+4. Nhấn nút **ĐĂNG NHẬP VÀO HỆ THỐNG**. Hệ thống sẽ tự động mở đúng giao diện làm việc theo chức vụ của bạn (**Quản lý**, **Lễ tân**, hoặc **Kỹ thuật viên**).
 
-<div class="image-placeholder">
-📸 <strong>Vị trí chèn ảnh minh họa:</strong> Chụp màn hình cửa sổ <code>Pengu Garage - Đăng nhập hệ thống</code> (<code>docs/public/images/bat-dau/dang-nhap.png</code>), đánh số 1-2-3 vào ô Tên đăng nhập, ô Mật khẩu, nút Ghi nhớ đăng nhập và nút Đăng nhập.
-</div>
+![Màn hình chào Pengu Garage](/images/bat-dau/01_ManHinh_Splash.png)
+
+![Màn hình Đăng nhập hệ thống Pengu Garage](/images/bat-dau/02_ManHinh_DangNhap.png)
 
 ---
 

@@ -1,4 +1,4 @@
-﻿# Hồ sơ khách hàng
+# Hồ sơ khách hàng
 
 Màn hình **Hồ sơ khách hàng** giúp Lễ tân tra cứu nhanh thông tin liên hệ của khách hàng, cập nhật thông tin cá nhân và xem danh sách các phương tiện mà khách hàng đang sở hữu.
 
@@ -7,9 +7,7 @@ Màn hình **Hồ sơ khách hàng** giúp Lễ tân tra cứu nhanh thông tin 
 ## 1. Đường dẫn truy cập
 - Trên thanh điều hướng (Header), chọn **Quản lý hóa đơn → Hồ sơ khách hàng**.
 
-<div class="image-placeholder">
-📸 <strong>Vị trí chèn ảnh minh họa:</strong> Chụp màn hình <code>Hồ sơ khách hàng</code> (<code>docs/public/images/le-tan/ho-so-khach-hang.png</code>).
-</div>
+![Màn hình Hồ sơ khách hàng](/images/quan-ly/09_QuanLy_KhachHang.png)
 
 ---
 

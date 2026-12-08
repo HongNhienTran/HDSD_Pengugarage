@@ -1,20 +1,37 @@
-﻿# Quản lý nhân viên
+# Quản lý nhân viên
 
-> **Đường dẫn trong phần mềm:** Thanh điều hướng → **Quản trị cửa hàng → Quản lý nhân viên**
+Màn hình **Quản lý nhân viên** giúp Quản lý gara tạo hồ sơ nhân sự mới, phân công chức vụ/chuyên môn, khóa hoặc mở khóa tài khoản đăng nhập và hỗ trợ đặt lại mật khẩu khi nhân viên quên.
 
-::: info Ghi chú biên soạn cho thành viên phụ trách phân hệ Quản lý
-Trang này cần trình bày chi tiết các nội dung sau:
-1. **Thêm nhân viên mới:**
-   - Nhập thông tin cá nhân, chọn **Chức vụ** (`Quản lý`, `Lễ tân`, `Kỹ thuật viên`) và **Chuyên môn** (nếu là Kỹ thuật viên).
-   - Giải thích cơ chế **hệ thống tự cấp tài khoản mặc định** (Tên đăng nhập = Mã nhân viên, mật khẩu khởi tạo mặc định = `123456`).
-2. **Cập nhật thông tin & Trạng thái làm việc:** Chỉnh sửa hồ sơ nhân viên hoặc cập nhật ngừng làm việc.
-3. **Quản lý tài khoản (Khóa / Mở khóa & Đặt lại mật khẩu):**
-   - Hướng dẫn **Khóa / Mở khóa tài khoản** khi nhân viên tạm nghỉ hoặc nghỉ việc.
-   - Hướng dẫn **Đổi / Đặt lại mật khẩu** khi nhân viên báo quên mật khẩu.
-:::
+---
 
-<div class="image-placeholder">
-📸 <strong>Vị trí paste ảnh:</strong>
-<br>• <code>docs/public/images/quan-ly/nhan-vien-danh-sach.png</code> — Màn hình Quản lý nhân viên.
-<br>• <code>docs/public/images/quan-ly/nhan-vien-tai-khoan.png</code> — Thao tác Khóa/Mở khóa và Đặt lại mật khẩu.
-</div>
+## 1. Đường dẫn truy cập
+- Trên thanh điều hướng (Header), chọn **Quản trị cửa hàng → Quản lý nhân viên**.
+
+![Màn hình Quản lý nhân viên](/images/quan-ly/10_QuanLy_NhanVien.png)
+
+---
+
+## 2. Thêm nhân viên mới & Tự động cấp tài khoản
+
+1. Nhấn nút **Xóa Trắng Form** (nếu đang chọn nhân viên khác) để chuẩn bị nhập mới.
+2. Điền đầy đủ thông tin nhân viên: họ tên, số điện thoại, email, địa chỉ, **Chức vụ** (`Quản lý`, `Lễ tân`, `Kỹ thuật viên`).
+   - Nếu chọn chức vụ là **Kỹ thuật viên**, chọn thêm **Chuyên môn** phù hợp (*Chuyên bảo dưỡng, Chuyên sửa hệ thống điện, Chuyên thay thế linh kiện, Chuyên chăm sóc, vệ sinh, rửa xe*).
+3. Nhấn nút **`+ Thêm Mới`**.
+   - **Cấp tài khoản tự động:** Hệ thống tự sinh mã nhân viên (ví dụ `NV005`) và tự động tạo tài khoản đăng nhập với:
+     - **Tên đăng nhập:** Chính là **Mã nhân viên** vừa cấp.
+     - **Mật khẩu mặc định ban đầu:** **`123456`**.
+   - Quản lý bàn giao Mã nhân viên và mật khẩu mặc định này cho nhân viên mới để đăng nhập lần đầu.
+
+---
+
+## 3. Cập nhật thông tin, Khóa/Mở khóa & Đặt lại mật khẩu
+
+Chọn một nhân viên trong bảng (hoặc nhấp chuột phải lên dòng nhân viên để mở menu nhanh):
+
+- **Cập nhật hồ sơ:** Chỉnh sửa thông tin cần thay đổi trên form rồi nhấn **Cập Nhật**.
+- **Khóa / Mở khóa tài khoản:**
+  - Khi nhân viên nghỉ việc hoặc tạm ngưng công tác, nhấn nút **Khóa Tài Khoản** (hoặc chọn *Khóa / Mở khóa nhân viên* từ menu chuột phải) và xác nhận. Tài khoản bị khóa sẽ không thể đăng nhập vào phần mềm.
+  - Khi cần khôi phục quyền truy cập, chọn lại nhân viên đó và nhấn **Mở Khóa Tài Khoản**.
+- **Đổi / Đặt lại mật khẩu:**
+  - Khi nhân viên báo quên mật khẩu, nhấn **Đổi Mật Khẩu Tài Khoản** (hoặc chuột phải chọn *Đặt lại mật khẩu...*).
+  - Quản lý có thể nhập mật khẩu mới tùy ý rồi bấm **Lưu Mật Khẩu**, hoặc bấm nhanh nút **Đặt về mặc định (`123456`)**.

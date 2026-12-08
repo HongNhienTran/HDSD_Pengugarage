@@ -1,4 +1,4 @@
-﻿# Lập hóa đơn thanh toán
+# Lập hóa đơn thanh toán
 
 Màn hình **Lập hóa đơn thanh toán** là nơi Lễ tân thu tiền và chốt hoàn tất cho hai nhóm đơn đang chờ:
 1. **Đơn tạm tính** được chuyển sang từ màn hình Bán hàng (POS).
@@ -9,9 +9,7 @@ Màn hình **Lập hóa đơn thanh toán** là nơi Lễ tân thu tiền và ch
 ## 1. Đường dẫn truy cập
 - Trên thanh điều hướng (Header), chọn **Quản lý hóa đơn → Lập hóa đơn thanh toán**.
 
-<div class="image-placeholder">
-📸 <strong>Vị trí chèn ảnh minh họa:</strong> Chụp màn hình <code>Lập hóa đơn thanh toán</code> (<code>docs/public/images/le-tan/lap-hoa-don-thanh-toan.png</code>), chia rõ khung trái (Danh sách hóa đơn chờ) và khung phải (Chi tiết &amp; Thanh toán).
-</div>
+![Màn hình Lập hóa đơn thanh toán](/images/le-tan/17_LeTan_LapHoaDonThanhToan.png)
 
 ---
 

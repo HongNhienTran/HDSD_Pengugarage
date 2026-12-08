@@ -8,12 +8,10 @@ Sau khi đăng nhập thành công, **Pengu Garage** tự động mở giao di�
 
 - **Góc trái:** Logo **PENGU GARAGE** (nhấp vào để quay nhanh về màn hình chính của vai trò).
 - **Khu vực giữa:** Các danh mục chức năng theo đúng thứ tự nghiệp vụ. Mục nào có mũi tên xuống sẽ mở menu thả xuống các màn hình con.
-- **Nút dấu `!` (Chấm than):** Đặt ngay kế bên nhóm menu cuối cùng, dùng để mở nhanh hộp thoại **Hướng dẫn sử dụng** ngay trong ứng dụng.
+- **Nút dấu `?` (Chấm hỏi):** Đặt ngay kế bên nhóm menu cuối cùng, dùng để mở nhanh hộp thoại **Hướng dẫn sử dụng** ngay trong ứng dụng.
 - **Góc phải:** Hiển thị **Tên nhân viên**, **Vai trò** đang đăng nhập và nút **Đăng xuất**.
 
-<div class="image-placeholder">
-📸 <strong>Vị trí chèn ảnh minh họa:</strong> Chụp thanh Header của một màn hình chính (<code>docs/public/images/bat-dau/header-chung.png</code>) và chú thích 4 vùng: Logo, Menu chức năng, Nút <code>!</code>, Cụm tài khoản &amp; Đăng xuất.
-</div>
+![Thanh điều hướng chung của Pengu Garage](/images/le-tan/12_LeTan_Dashboard.png)
 
 ---
 

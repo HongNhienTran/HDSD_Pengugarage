@@ -1,4 +1,4 @@
-﻿# Hàng đợi xe tại xưởng (Kanban 4 cột)
+# Hàng đợi xe tại xưởng (Kanban 4 cột)
 
 Màn hình **Hàng đợi xe tại xưởng** giúp Lễ tân quan sát trực quan toàn bộ xe đang có mặt tại gara theo mô hình bảng **Kanban 4 cột**, theo dõi tiến độ sửa chữa theo thời gian thực và thực hiện thao tác **Chốt báo giá & Phân công KTV**.
 
@@ -7,9 +7,7 @@ Màn hình **Hàng đợi xe tại xưởng** giúp Lễ tân quan sát trực q
 ## 1. Đường dẫn truy cập
 - Trên thanh điều hướng (Header), chọn **Tiếp nhận → Hàng đợi xe tại xưởng**.
 
-<div class="image-placeholder">
-📸 <strong>Vị trí chèn ảnh minh họa:</strong> Chụp toàn cảnh bảng Kanban <code>Hàng Đợi Xe Tại Xưởng</code> (<code>docs/public/images/le-tan/hang-doi-kanban.png</code>) hiển thị đủ 4 cột từ trái sang phải.
-</div>
+![Màn hình Hàng đợi xe tại xưởng (Kanban 4 cột)](/images/le-tan/14_LeTan_HangDoiKanban.png)
 
 ---
 
@@ -28,11 +26,7 @@ Góc trên bên phải hiển thị tổng số **Đang tại xưởng: X xe**, 
 
 ## 3. Chốt báo giá & Phân công KTV (Tại cột 2)
 
-Khi nhấp vào thẻ xe ở cột **2. CHỜ XÁC NHẬN BÁO GIÁ**, cửa sổ **Báo Giá & Phân Công Sửa Chữa** sẽ mở ra.
-
-<div class="image-placeholder">
-📸 <strong>Vị trí chèn ảnh minh họa:</strong> Chụp cửa sổ <code>Báo Giá &amp; Phân Công Sửa Chữa</code> (<code>docs/public/images/le-tan/chot-bao-gia-phan-cong.png</code>), làm nổi bật bảng hạng mục dịch vụ/phụ tùng, cột chọn KTV và 2 nút ở chân cửa sổ.
-</div>
+Khi nhấp vào thẻ xe ở cột **2. BÁO GIÁ**, cửa sổ **Báo Giá & Phân Công Sửa Chữa** sẽ mở ra.
 
 ### Các bước thực hiện
 1. **Kiểm tra bảng hạng mục báo giá:** Xem kỹ từng dòng dịch vụ, phụ tùng đi kèm, số lượng, đơn giá, thuế VAT và **Tổng tiền** ở phía dưới để thông báo cho khách hàng.

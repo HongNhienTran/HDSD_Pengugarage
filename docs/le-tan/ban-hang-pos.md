@@ -1,4 +1,4 @@
-﻿# Tạo đơn bán hàng tại quầy (POS)
+# Tạo đơn bán hàng tại quầy (POS)
 
 Màn hình **Tạo đơn bán hàng (POS)** phục vụ bán lẻ phụ tùng, dầu nhớt, phụ kiện trực tiếp tại quầy cho khách hàng (không cần lập phiếu tiếp nhận sửa chữa).
 
@@ -7,9 +7,7 @@ Màn hình **Tạo đơn bán hàng (POS)** phục vụ bán lẻ phụ tùng, d
 ## 1. Đường dẫn truy cập
 - Trên thanh điều hướng (Header), chọn **Bán hàng & Phụ tùng → Tạo đơn bán hàng**.
 
-<div class="image-placeholder">
-📸 <strong>Vị trí chèn ảnh minh họa:</strong> Chụp toàn màn hình <code>Tạo đơn bán hàng (POS)</code> (<code>docs/public/images/le-tan/pos-ban-hang.png</code>), đánh dấu: Thanh Tab hóa đơn song song, Lưới 16 sản phẩm, Ô tìm kiếm/quét mã, Cụm Khách hàng &amp; Khuyến mãi, và 3 nút thao tác thanh toán.
-</div>
+![Màn hình Tạo đơn bán hàng tại quầy (POS)](/images/le-tan/15_LeTan_BanHangPOS.png)
 
 ---
 

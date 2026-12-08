@@ -1,4 +1,4 @@
-﻿# Tra cứu sản phẩm
+# Tra cứu sản phẩm
 
 Màn hình **Tra cứu sản phẩm** cho phép Lễ tân kiểm tra nhanh giá bán, đơn vị tính, số lượng tồn kho và tình trạng kinh doanh của phụ tùng/vật tư để tư vấn chính xác cho khách hàng.
 
@@ -7,9 +7,7 @@ Màn hình **Tra cứu sản phẩm** cho phép Lễ tân kiểm tra nhanh giá 
 ## 1. Đường dẫn truy cập
 - Trên thanh điều hướng (Header), chọn **Bán hàng & Phụ tùng → Tra cứu sản phẩm**.
 
-<div class="image-placeholder">
-📸 <strong>Vị trí chèn ảnh minh họa:</strong> Chụp màn hình <code>Tra Cứu Sản Phẩm &amp; Phụ Tùng</code> (<code>docs/public/images/le-tan/tra-cuu-san-pham.png</code>).
-</div>
+![Màn hình Tra cứu sản phẩm & phụ tùng](/images/le-tan/16_LeTan_TraCuuSanPham.png)
 
 ---
 
@@ -27,5 +25,4 @@ Màn hình **Tra cứu sản phẩm** cho phép Lễ tân kiểm tra nhanh giá 
    - **Tồn kho:** Lọc theo tình trạng còn hàng / sắp hết / hết hàng.
    - **Trạng thái:** Lọc sản phẩm đang kinh doanh hoặc ngừng kinh doanh.
    - Nhấn nút làm mới bên cạnh để đặt lại bộ lọc và tải dữ liệu mới nhất.
-3. **Xem chi tiết sản phẩm:** Chọn một dòng sản phẩm trong bảng rồi nhấn nút **Xem Chi Tiết Sản Phẩm** (màu cam ở góc trên bên phải) để xem đầy đủ thông số, thuế VAT, mô tả và hình ảnh sản phẩm.
-   - *Lưu ý:* Nếu chưa chọn dòng nào mà bấm nút, hệ thống sẽ nhắc **"Vui lòng chọn một sản phẩm trong danh sách để xem chi tiết!"**.
+3. **Xem chi tiết sản phẩm:** **Nhấp đúp chuột** vào một dòng sản phẩm trong bảng để mở cửa sổ **Chi tiết sản phẩm**, xem đầy đủ thông số, thuế VAT, mô tả và hình ảnh sản phẩm.

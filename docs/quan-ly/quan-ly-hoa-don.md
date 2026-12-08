@@ -1,16 +1,24 @@
-﻿# Quản lý hóa đơn
+# Quản lý hóa đơn
 
-> **Đường dẫn trong phần mềm:** Thanh điều hướng → **Hạng mục vận hành → Quản lý hóa đơn**
+Màn hình **Quản lý hóa đơn** cho phép Quản lý theo dõi toàn bộ hóa đơn bán lẻ phụ tùng và hóa đơn dịch vụ sửa chữa phát sinh tại gara, lọc theo khoảng ngày và in lại hóa đơn khi cần.
 
-::: info Ghi chú biên soạn cho thành viên phụ trách phân hệ Quản lý
-Trang này cần trình bày chi tiết các nội dung sau:
-1. **Tìm kiếm & Bộ lọc:** Tìm theo mã hóa đơn, tên/SĐT khách, biển số; lọc theo **Loại hóa đơn** (`Bán lẻ` / `Dịch vụ`), **Trạng thái thanh toán**, và **Khoảng ngày**.
-2. **Xem chi tiết hóa đơn:** Kiểm tra danh sách hạng mục, thuế VAT, giảm giá, phương thức thanh toán và nhân viên lập.
-3. **In lại hóa đơn:** Hướng dẫn bấm nút in lại bản sao hóa đơn khi khách hàng yêu cầu.
-:::
+---
 
-<div class="image-placeholder">
-📸 <strong>Vị trí paste ảnh:</strong>
-<br>• <code>docs/public/images/quan-ly/hoa-don-danh-sach.png</code> — Danh sách Quản lý hóa đơn.
-<br>• <code>docs/public/images/quan-ly/hoa-don-chi-tiet.png</code> — Cửa sổ Chi tiết hóa đơn.
-</div>
+## 1. Đường dẫn truy cập
+- Trên thanh điều hướng (Header), chọn **Hạng mục vận hành → Quản lý hóa đơn**.
+
+![Màn hình Quản lý hóa đơn](/images/quan-ly/08_QuanLy_HoaDon.png)
+
+---
+
+## 2. Tìm kiếm, Lọc & Xem chi tiết hóa đơn
+
+1. **Tìm kiếm nhanh:** Nhập mã hóa đơn, tên khách hàng, số điện thoại hoặc biển số xe vào ô tìm kiếm.
+2. **Bộ lọc đa điều kiện:**
+   - **Loại hóa đơn:** `Tất cả`, `Bán lẻ`, `Dịch vụ`.
+   - **Trạng thái thanh toán:** `Tất cả`, `Đã thanh toán`, `Chờ thanh toán`, `Đã hủy`.
+   - **Khoảng ngày:** Chọn ngày bắt đầu và ngày kết thúc để lọc giao dịch theo kỳ.
+3. **Xem chi tiết & In lại hóa đơn:**
+   - **Nhấp đúp chuột** vào một dòng hóa đơn trong bảng để mở cửa sổ **Chi tiết hóa đơn**.
+   - Kiểm tra đầy đủ thông tin khách hàng, danh sách sản phẩm/dịch vụ, mức giảm giá khuyến mãi, thuế VAT, tổng tiền thanh toán, phương thức thanh toán và nhân viên lập.
+   - Nhấn nút **In hóa đơn** để in lại bản sao giao cho khách hàng hoặc lưu chứng từ.

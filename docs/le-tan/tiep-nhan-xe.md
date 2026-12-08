@@ -1,4 +1,4 @@
-﻿# Tiếp nhận xe
+# Tiếp nhận xe
 
 Màn hình **Tiếp nhận xe** dùng để ghi nhận xe mới vào xưởng, tra cứu thông tin khách hàng/biển số, phân luồng kiểm tra kỹ thuật và quản lý toàn bộ danh sách phiếu tiếp nhận.
 
@@ -7,9 +7,7 @@ Màn hình **Tiếp nhận xe** dùng để ghi nhận xe mới vào xưởng, t
 ## 1. Đường dẫn truy cập
 - Trên thanh điều hướng (Header), chọn **Tiếp nhận → Tiếp nhận xe**.
 
-<div class="image-placeholder">
-📸 <strong>Vị trí chèn ảnh minh họa:</strong> Chụp màn hình danh sách <code>Tiếp nhận xe</code> (<code>docs/public/images/le-tan/tiep-nhan-danh-sach.png</code>) gồm 4 thẻ chỉ số, thanh tìm kiếm/lọc trạng thái và bảng phiếu tiếp nhận.
-</div>
+![Màn hình danh sách Tiếp nhận xe](/images/le-tan/13_LeTan_TiepNhanXe.png)
 
 ---
 
@@ -37,10 +35,6 @@ Bên phải tiêu đề có nhãn **Tiếp nhận hôm nay: X xe**, nút **Tạo
 ## 3. Tạo Phiếu Tiếp Nhận Xe mới
 
 Nhấn nút **Tạo Tiếp Nhận** ở góc trên bên phải để mở cửa sổ **Phiếu Tiếp Nhận Xe**.
-
-<div class="image-placeholder">
-📸 <strong>Vị trí chèn ảnh minh họa:</strong> Chụp cửa sổ modal <code>Phiếu Tiếp Nhận Xe</code> (<code>docs/public/images/le-tan/tao-tiep-nhan.png</code>), đánh số 3 phần: Thông tin xe &amp; chủ xe, Thông số bàn giao, Dịch vụ yêu cầu &amp; KTV kiểm tra.
-</div>
 
 ### Bước 1: Tra cứu hoặc thêm nhanh Phương tiện & Chủ xe
 1. Nhập **Biển số xe** vào ô tìm kiếm rồi bấm nút tìm kiếm bên cạnh.

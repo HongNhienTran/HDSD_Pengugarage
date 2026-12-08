@@ -1,14 +1,19 @@
-﻿# Tra cứu phụ tùng
+# Tra cứu phụ tùng
 
-> **Đường dẫn trong phần mềm:** Thanh điều hướng → **Tra cứu phụ tùng**
+Màn hình **Tra cứu phụ tùng** giúp Kỹ thuật viên kiểm tra nhanh mã phụ tùng, tên gọi, đơn vị tính và số lượng tồn kho hiện tại trước khi đề xuất thay thế hoặc lấy vật tư tại kho.
 
-::: info Ghi chú biên soạn cho thành viên phụ trách phân hệ Kỹ thuật viên
-Trang này cần trình bày chi tiết các nội dung sau:
-1. **Tìm kiếm nhanh phụ tùng trong kho:** Nhập mã sản phẩm, tên phụ tùng hoặc đơn vị tính để kiểm tra số lượng tồn kho trước khi đề xuất thay thế.
-2. **Lọc theo Danh mục, Tồn kho và Trạng thái:** Giúp KTV biết vật tư nào còn sẵn hàng hay sắp hết.
-3. **Xem chi tiết phụ tùng:** Chọn dòng và nhấn **Xem Chi Tiết Sản Phẩm** (lưu ý chế độ chỉ xem, không hiển thị giá vốn và không chỉnh sửa tồn kho).
-:::
+---
 
-<div class="image-placeholder">
-📸 <strong>Vị trí paste ảnh:</strong> Chụp màn hình <code>Tra cứu phụ tùng</code> từ giao diện Kỹ thuật viên (<code>docs/public/images/ky-thuat-vien/tra-cuu-phu-tung.png</code>).
-</div>
+## 1. Đường dẫn truy cập
+- Trên thanh điều hướng (Header), chọn **Tra cứu phụ tùng**.
+
+![Màn hình Tra cứu phụ tùng Kỹ thuật viên](/images/ky-thuat-vien/20_KTV_TraCuuPhuTung.png)
+
+---
+
+## 2. Cách tra cứu & xem thông tin
+
+1. **Tìm kiếm nhanh:** Nhập **Mã SP, Tên sản phẩm hoặc ĐVT** vào ô tìm kiếm bo tròn phía trên bảng.
+2. **Lọc nhanh:** Kết hợp bộ lọc **Danh mục**, **Tồn kho** (`Còn hàng (> 0)`, `Sắp hết hàng`, `Hết hàng (= 0)`) và **Trạng thái**. Nhấn nút **Làm mới** bên phải để đặt lại bộ lọc.
+3. **Xem chi tiết phụ tùng:** **Nhấp đúp chuột** vào một dòng phụ tùng bất kỳ trong bảng để mở cửa sổ **Chi tiết sản phẩm** (xem thông số, mô tả và hình ảnh minh họa).
+4. **Chế độ chỉ xem:** Màn hình chỉ phục vụ tra cứu, không hiển thị giá vốn/lợi nhuận và không cho phép chỉnh sửa tồn kho.

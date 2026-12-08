@@ -7,9 +7,7 @@ Màn hình **Dashboard** là giao diện mặc định ngay khi Lễ tân đăng
 ## 1. Đường dẫn truy cập
 - Trên thanh điều hướng (Header), nhấn trực tiếp vào mục **Dashboard** (hoặc nhấp vào logo **PENGU GARAGE** ở góc trái).
 
-<div class="image-placeholder">
-📸 <strong>Vị trí chèn ảnh minh họa:</strong> Chụp toàn cảnh màn hình <code>Dashboard Lễ tân</code> (<code>docs/public/images/le-tan/dashboard.png</code>), đánh dấu 3 thẻ chỉ số trên cùng, Hàng Đợi Phương Tiện, Thao Tác Nhanh Nghiệp Vụ và Hàng Đợi Xe Tại Xưởng.
-</div>
+![Màn hình Dashboard Lễ tân](/images/le-tan/12_LeTan_Dashboard.png)
 
 ---
 
